@@ -1,0 +1,12 @@
+import os
+
+DATA_PATH = "data/DeepTherm"
+
+WINDOW_SIZE = 300
+NUM_CELLS = 36
+
+BATCH_SIZE = 8
+EPOCHS = 10
+LEARNING_RATE = 0.001
+
+DEVICE = "cpu"

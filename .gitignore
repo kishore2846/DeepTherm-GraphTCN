@@ -1,0 +1,5 @@
+speech_venv/
+pack_gnn_env/
+*.pkl
+*.pth
+*.parquet
