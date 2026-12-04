@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software repository, please cite it using the metadata below."
+title: "DeepTherm: Graph-TCN-Based Multi-Cell Battery Surface Temperature Forecasting"
+type: software
+authors:
+  - family-names: "J"
+    given-names: "LalithKishore"
+  - family-names: "SR"
+    given-names: "Nidish"
+  - family-names: "Rakshan"
+    given-names: "Sriman"
+  - family-names: "K"
+    given-names: "Gowtham"
+  - family-names: "Satheesh"
+    given-names: "Rahul"
+  - family-names: "K. V."
+    given-names: "Iswarya"
+repository-code: "https://github.com/kishore2846/DeepTherm-GraphTCN"
+license: MIT
+keywords:
+  - electric vehicle battery
+  - battery thermal management
+  - graph neural networks
+  - temporal convolutional network
+  - surface temperature forecasting
+  - multi-cell battery pack
+references:
+  - type: dataset
+    authors:
+      - family-names: "de la Vega Hernández"
+        given-names: "Joaquín"
+      - family-names: "Ortega Redondo"
+        given-names: "Juan Antonio"
+      - family-names: "Riba Ruiz"
+        given-names: "Jordi Roger"
+    title: "Lithium-Ion Battery Pack Cycling Dataset with CC-CV Charging and WLTP/Constant Discharge Profiles"
+    year: 2025
+    doi: "10.34810/data2395"
+    license: CC-BY-4.0

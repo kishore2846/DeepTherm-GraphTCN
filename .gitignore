@@ -1,5 +1,42 @@
-speech_venv/
+# Virtual environments
 pack_gnn_env/
-*.pkl
-*.pth
+speech_venv/
+venv/
+.venv/
+env/
+
+# Python caches & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Raw datasets & large binary caches (excluded for GitHub safety)
 *.parquet
+*.pkl
+data/DeepTherm/*.parquet
+
+# Local checkpoints / backups / legacy root weights
+*.pth
+!checkpoints/*.pth
+checkpoints_backup/
+battery_model.pth
+battery_model_original_backup.pth
+
+# Audit backups & local manuscript/LaTeX toolchains
+results_with_faulty_sensor_backup/
+paper_revision_package/
+DeepTherm_IEEE_6Page_Final/
+tectonic_bin/
+tectonic.zip
+
+# IDE, OS, environment & log artifacts
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
